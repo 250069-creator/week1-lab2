@@ -1,0 +1,35 @@
+import java.util.Scanner;
+public class week1 {
+    public static void main(String[] args){
+        //problem1
+//        System.out.println(" Nizomov Jaloliddin");
+//        System.out.println(" Tashkent city , Mirzo Ulug'bek district");
+//        System.out.println(" 75 house");
+//        System.out.println(" Uzbekistan");
+
+        //Problem2
+//        Scanner input = new Scanner(System.in);
+//        System.out.println("Please enter your name: ");
+//        String name = input.nextLine();
+//        System.out.println("HI "+name);
+
+
+        //Problem3
+//        double width=4.5;
+//        double height=7.9;
+//        double area= width*height;
+//        double P= 2*(width+height);
+//        System.out.println("Are is :"+area+" Perimeter is:"+P);
+
+        //Problem 4
+//        Scanner input = new Scanner(System.in);
+//        System.out.println("enter radis of the cylinder:");
+//        double r= input.nextDouble();
+//        System.out.println("enter the length of the cylinder:");
+//        double l=  input.nextDouble();
+//        double area=r*r*Math.PI;
+//        double volume=area*l;
+//        System.out.println("Are is : "+area+",   Volume is :"+volume);
+
+    }
+}
