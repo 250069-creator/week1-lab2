@@ -33,3 +33,157 @@ public class week1 {
 
     }
 }
+
+//import java.util.Scanner;
+//public class lab2 {
+//    public static void main(String[] args){
+        //problem1
+//        System.out.println(" Nizomov Jaloliddin");
+//        System.out.println(" Tashkent city , Mirzo Ulug'bek district");
+//        System.out.println(" 75 house");
+//        System.out.println(" Uzbekistan");
+
+        //Problem2
+//        Scanner input = new Scanner(System.in);
+//        System.out.println("Please enter your name: ");
+//        String name = input.nextLine();
+//        System.out.println("HI "+name);
+
+
+        //Problem3
+//        double width=4.5;
+//        double height=7.9;
+//        double area= width*height;
+//        double P= 2*(width+height);
+//        System.out.println("Are is :"+area+" Perimeter is:"+P);
+
+        //Problem 4
+//        Scanner input = new Scanner(System.in);
+//        System.out.println("enter radis of the cylinder:");
+//        double r= input.nextDouble();
+//        System.out.println("enter the length of the cylinder:");
+//        double l=  input.nextDouble();
+//        double area=r*r*Math.PI;
+//        double volume=area*l;
+//        System.out.println("Are is : "+area+",   Volume is :"+volume);
+
+//    }
+//    public static void main(String[] args){
+//        int age=19;
+//        System.out.printf("Age: %d%n",age);
+//         double price=12.5;
+//        System.out.printf("Price:%f%n", price);
+//        System.out.printf("Height: %f%n ",12.59);
+//        System.out.printf("Age of the tree: %f%n", 123.87);
+//        System.out.printf("Price (2 decimals): %.2f%n", 12.5);
+//        System.out.printf(" Price (only 2 decimals) : %.2f%n", 12.623);
+//        System.out.printf(" Height : %.2f%n ", 12.7344);
+//        System.out.printf(" Name : %s%n ", "Jaloiddin");
+//        System.out.printf("mood : %s%n ", " i am feeling good, it's a new day, it's new life, and iam feeling good");
+//        String name= "jaloliidn";
+//        System.out.printf("Name : %s%n", name);
+//        System.out.printf("Grade: %c%n", 'A');
+//        System.out.printf("Passed the exam: %b%n",true);
+//        System.out.printf("didn't study at all: %b%n",true);
+//        boolean didStudy= false;
+//        System.out.printf("he didn't study at all for the exam:", didStudy);
+//        System.out.printf("Hello%nWorld%n");
+//        System.out.printf("you are%nGOOD%nMAN%n");
+//        System.out.printf("Stundet name: %s%n Student age: %d%n Student Grade: %c%n  Student GPA: %.1f%n ", "Jaloliddin",19,'B',3.5);
+
+        //formatting
+//        System.out.printf("Right aligned number: %-10d",123);
+//        System.out.printf("some number has a space in its right side %-30d ", 1234);
+//        System.out.printf(" %20d%n",5);
+//        System.out.printf(" %30d %-10d", 34,25);
+//        System.out.printf("Zero padded number: %05d%n",233459888);
+//      System.out.printf("%034d%n", 23);
+//        System.out.printf("Balance: %.2f%n ",1234.544);
+//        System.out.printf("Money in my bank accaunt: %.5f%n",1234.862);
+
+        //Problem5
+//     Scanner input = new Scanner(System.in);
+//     System.out.println("Enter the side and lengths of the traingular circle:");
+//     double side=input.nextDouble();
+//     double length = input.nextDouble();
+//     double area=(Math.sqrt(3)/4)*side*side;
+//     double volume=area*length;
+//     System.out.println("The area is :"+area);
+//     System.out.println("The volume is:"+volume);
+//
+//        Scanner sc = new Scanner(System.in);
+//        double side, length;
+//        double area, volume;
+//        System.out.println("Enter the lenght and sides of the equatrial traingle:");
+//        side =sc.nextDouble();
+//        length= sc.nextDouble();
+//        area= (Math.sqrt(3)/4)*side*side;
+//        volume = area*length;
+//        System.out.println("The area od equatrial traingle is:"+area);
+//        System.out.println("The volume of the traingular prism is :"+volume);
+//        sc.close();
+//        Scanner input= new Scanner (System.in);
+//        System.out.println("Meal price :");
+//        double price =input.nextDouble();
+//        double tax = price+(price*18/100);
+//        double tip = price*18/100;
+//        System.out.println("Your shot: "+price);
+//        System.out.println("You have to pay with tax :"+tax);
+//        System.out.println("The tip that you have to give us is:"+tip);
+//        Scanner input = new Scanner(System.in);
+//        System.out.println("Enter the driving distance:");
+//        double distance =input.nextDouble();
+//        System.out.println("Enter miles per gallon :");
+//        double gallon =input.nextDouble();
+//        System.out.println("Enter price per gallon:");
+//        double price=input.nextDouble();
+//        double totalPrice = (distance/gallon)*price;
+//        System.out.println("The cost of the driving is:"+totalPrice);
+//         Scanner input =new Scanner(System.in);
+//         System.out.println("Enter your 4 digits number:");
+//         int n = input.nextInt();
+//         int d1=(n/1000);
+//         int d2=(n/100)%10;
+//         int d3=(n/10)%10;
+//         int d4=n%10;
+//         int sum =d1+d2+d3+d4;
+//         System.out.println(d1+"+"+d2+"+"+d3+"+"+d4+"="+sum);
+
+//        Scanner input=new Scanner(System.in);
+//        System.out.println("Enter a 4 digits number:");
+//        int n = input.nextInt();
+//        int d1 = n/1000;
+//        int d2 = (n/100)%10;
+//        int d3 = (n/10)%10;
+//        int d4 = n%10;
+//        int sum = d1+d2+d3+d4;
+//        System.out.println(d1+"+"+d2+"+"+d3+"+"+d4+"="+sum);
+
+//        Scanner input= new Scanner(System.in);
+//        System.out.println("Enter three numbers:");
+//        int n1= input.nextInt();
+//        int n2=input.nextInt();
+//        int n3=input.nextInt();
+//
+//        int min = Math.min(n1, Math.min(n2,n3));
+//        int max = Math.max(n1,Math.max(n2,n3));
+//        int middile=n1+n2+n3-min-max;
+//        System.out.println("The minimum value of these is:"+min);
+//        System.out.println("The maximum value of these is:"+max);
+//        System.out.println("The middle value of these is:"+middile);
+
+//        Scanner input = new Scanner(System.in);
+//        System.out.println("Enter three integer numbers:");
+//        int a =input.nextInt();
+//        int b =input.nextInt();
+//        int c= input.nextInt();
+//        int d=input.nextInt();
+//        int min=Math.min(d,Math.min(a,Math.min(b,c)));
+//        int max=Math.max(d,Math.max(a,Math.max(b,c)));
+//        System.out.println("The minimum of these numbers is:"+min);
+//        System.out.println("The maximum of this numbers is:"+max);
+//        
+
+//    }
+//
+//}
